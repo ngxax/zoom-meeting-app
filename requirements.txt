@@ -1,2 +1,10 @@
 requests==2.31.0
 python-dotenv==1.0.0
+
+# 開発・テスト用依存関係
+pytest==7.4.3
+pytest-cov==4.1.0
+pytest-asyncio==0.21.1
+flake8==6.1.0
+bandit==1.7.5
+safety==2.3.5
